@@ -1,69 +1,76 @@
-<h1 align="center">Hi there, I'm Adira Radzan Badriana 👋</h1>
-<h3 align="center">Frontend Developer from Indonesia</h3>
+<h1 align="center">Hi, I'm Adira Radzan Badriana 👋</h1>
+<p align="center">
+  <b>Frontend Developer from Indonesia</b><br/>
+  I build clean, accessible web applications, from government dashboards to event platforms.
+</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=adiraradzan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="mailto:adira.radzan.badriana@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/adira_radzan" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.youtube.com/@adiraradzanbadriana" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <img src="https://komarev.com/ghpvc/?username=adiraradzan&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
 
-### 🚀 About Me
+## 🙋 About Me
 
+- 💼 Frontend developer focused on **React / Next.js**, with hands-on experience in **Laravel** and **Android**
+- 🏛️ Built a **digital administration system** for Kelurahan Lebakgede (Bandung) during my internship
 - 🔭 Currently working on **[Yahtaj](https://yahtaj-phi.vercel.app/#/beranda)**
-- 🌱 Currently learning **Laravel**
-- 💬 Ask me about **Android development**
-- 📫 Reach me at **adira.radzan.badriana@gmail.com**
+- 🌱 Currently deepening my skills in **Laravel** and **full-stack TypeScript**
+- 💬 Ask me about **web development, UI/UX, and Android development**
 
 ---
 
-### 🌐 Connect with Me
+## 🚀 Featured Projects
+
+| Project | Description | Tech Stack | Links |
+|:--|:--|:--|:--|
+| **[Sistem Satu Data Kelurahan Lebakgede](https://github.com/AdiraRadzan/SystemKelurahanLebakGede)** | Web application for village office (kelurahan) administration in Bandung: role-based access for 5 official roles, activity planning and approval workflow, incoming letter disposition, monthly calendar, Excel export, and population data synced from Google Sheets. | Next.js 16, TypeScript, Tailwind CSS, Zustand, Zod, Recharts | [Live Demo](https://system-kelurahan-lebak-gede.vercel.app) |
+| **[Dashboard Data Penduduk Lebakgede](https://github.com/AdiraRadzan/DataPendudukKelurahanLebakGede)** | Admin dashboard for managing resident data, with Google Sheets as the database. Includes statistics and charts, bulk editing, CSV import/export, a hashed PIN login with rate limiting, and an audit log. | HTML, CSS, JavaScript, Google Apps Script | [Live Demo](https://datapenduduklebakgede.vercel.app) |
+| **[TemuEvent](https://github.com/AdiraRadzan/Temu-Event)** | Event management platform for Indonesia with three roles (Admin, Event Organizer, User): event CRUD, organizer verification, participant registration, favorites, and ratings and reviews. | Laravel 12, PHP, Blade, Bootstrap 5, SQLite | [Repo](https://github.com/AdiraRadzan/Temu-Event) |
+| **[Yahtaj](https://yahtaj-phi.vercel.app/#/beranda)** | Ongoing web project. | Web | [Live Demo](https://yahtaj-phi.vercel.app/#/beranda) |
+| **[Rekayasa Fitur](https://github.com/AdiraRadzan/Rekayasa-Fitur)** | Group coursework on feature engineering: a text dataset of Instagram comments collected through an API, prepared for data processing. | Dataset (CSV), Data Collection via API | [Repo](https://github.com/AdiraRadzan/Rekayasa-Fitur) |
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
 
 <p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap" alt="Frontend" />
+</p>
 
-  <a href="https://instagram.com/adira_radzan" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.youtube.com/@adiraradzanbadriana" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
+**Backend & Database**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,python,flask,mysql,postgres,sqlite,mongodb,firebase" alt="Backend and Database" />
+</p>
+
+**Mobile**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,react" alt="Mobile" />
+</p>
+
+**Tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,figma,vscode,cs" alt="Tools" />
 </p>
 
 ---
 
-### 🛠️ Languages & Tools
+## 📊 GitHub Stats
 
-<p align="left">
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/></a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/></a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="figma" width="40" height="40"/></a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" alt="firebase" width="40" height="40"/></a>
-  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="flask" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="kotlin" width="40" height="40"/></a>
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/></a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="reactnative" width="40" height="40"/></a>
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="sqlite" width="40" height="40"/></a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwind" width="40" height="40"/></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a>
-  <a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/></a>
-</p>
-
----
-
-### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adiraradzan" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=AdiraRadzan&theme=default&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+<p align="center">
+  <i>Open to collaboration. Feel free to reach out!</i>
 </p>
