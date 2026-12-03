@@ -16,6 +16,7 @@
 ## 🙋 About Me
 
 - 💼 Frontend developer focused on **React / Next.js**, with hands-on experience in **Laravel** and **Android**
+- 🛒 Built and run **[BARTopUp](https://bartopup.my.id)**, a production top-up and PPOB platform, solo from design to deployment
 - 🏛️ Built a **digital administration system** for Kelurahan Lebakgede (Bandung) during my internship
 - 🔭 Currently working on **[Yahtaj](https://yahtaj-phi.vercel.app/#/beranda)**
 - 🌱 Currently deepening my skills in **Laravel** and **full-stack TypeScript**
@@ -27,6 +28,7 @@
 
 | Project | Description | Tech Stack | Links |
 |:--|:--|:--|:--|
+| **[BARTopUp](https://bartopup.my.id)** | Top-up platform for games, mobile credit, data packages, and PPOB bill payments, with automated 24/7 processing and transparent transaction status. Designed, built, and deployed solo, running in production. | Next.js, Bun, PostgreSQL, Docker, Cloudflare | [Live Site](https://bartopup.my.id) · 🔒 Private repo |
 | **[Sistem Satu Data Kelurahan Lebakgede](https://github.com/AdiraRadzan/SystemKelurahanLebakGede)** | Web application for village office (kelurahan) administration in Bandung: role-based access for 5 official roles, activity planning and approval workflow, incoming letter disposition, monthly calendar, Excel export, and population data synced from Google Sheets. | Next.js 16, TypeScript, Tailwind CSS, Zustand, Zod, Recharts | [Live Demo](https://system-kelurahan-lebak-gede.vercel.app) |
 | **[Dashboard Data Penduduk Lebakgede](https://github.com/AdiraRadzan/DataPendudukKelurahanLebakGede)** | Admin dashboard for managing resident data, with Google Sheets as the database. Includes statistics and charts, bulk editing, CSV import/export, a hashed PIN login with rate limiting, and an audit log. | HTML, CSS, JavaScript, Google Apps Script | [Live Demo](https://datapenduduklebakgede.vercel.app) |
 | **[TemuEvent](https://github.com/AdiraRadzan/Temu-Event)** | Event management platform for Indonesia with three roles (Admin, Event Organizer, User): event CRUD, organizer verification, participant registration, favorites, and ratings and reviews. | Laravel 12, PHP, Blade, Bootstrap 5, SQLite | [Repo](https://github.com/AdiraRadzan/Temu-Event) |
@@ -58,7 +60,7 @@
 **Tools**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,figma,vscode,cs" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,bun,cloudflare,vercel,figma,vscode,cs" alt="Tools" />
 </p>
 
 ---
