@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Adira Radzan Badriana 👋</h1>
 <p align="center">
-  <b>Frontend Developer from Indonesia</b><br/>
+  <b>Software Engineer from Indonesia</b><br/>
   I build clean, accessible web applications, from government dashboards to event platforms.
 </p>
 
@@ -15,7 +15,7 @@
 
 ## 🙋 About Me
 
-- 💼 Frontend developer focused on **React / Next.js**, with hands-on experience in **Laravel** and **Android**
+- 💼 Software engineer focused on **React / Next.js**, with hands-on experience in **Laravel** and **Android**
 - 🛒 Built and run **[BARTopUp](https://bartopup.my.id)**, a production top-up and PPOB platform, solo from design to deployment
 - 🏛️ Built a **digital administration system** for Kelurahan Lebakgede (Bandung) during my internship
 - 🔭 Currently working on **[Yahtaj](https://yahtaj-phi.vercel.app/#/beranda)**
