@@ -15,12 +15,21 @@
 
 ## 🙋 About Me
 
-- 💼 Software engineer focused on **React / Next.js**, with hands-on experience in **Laravel** and **Android**
-- 🛒 Built and run **[BARTopUp](https://bartopup.my.id)**, a production top-up and PPOB platform, solo from design to deployment
-- 🏛️ Built a **digital administration system** for Kelurahan Lebakgede (Bandung) during my internship
-- 🔭 Currently working on **[Yahtaj](https://yahtaj-phi.vercel.app/#/beranda)**
-- 🌱 Currently deepening my skills in **Laravel** and **full-stack TypeScript**
-- 💬 Ask me about **web development, UI/UX, and Android development**
+Hello, I'm Adira, a software engineer from Indonesia who enjoys building clean, accessible web applications, from government dashboards to event platforms. **One goal every day: get 1% better.**
+
+- 💼 Focused on **React / Next.js**, with additional experience in **Laravel** and **Android**
+- 🛒 I build and operate **[BARTopUp](https://bartopup.my.id)** on my own, from design to deployment
+- 🏛️ Currently developing **[Satu Data Kelurahan](https://system-kelurahan-lebak-gede.vercel.app)** for Kelurahan Lebakgede, started during my internship
+- 🌱 Currently exploring **Laravel** and **TypeScript**
+- 🌐 Portfolio: **[portofolio-arb.my.id](https://www.portofolio-arb.my.id/)** · 📄 [CV](https://www.portofolio-arb.my.id/assets/CV_Adira_Radzan_Badriana.pdf)
+
+---
+
+## 📖 My Story
+
+- **2022 · Beginnings.** Learned to structure layouts, components, and clean interfaces, then turn designs into working code.
+- **2026 · Growth.** Added Laravel with TemuEvent, then Next.js and TypeScript with the Kelurahan Lebakgede system.
+- **Now.** Running BARTopUp 24/7 and developing Satu Data Kelurahan.
 
 ---
 
@@ -28,12 +37,24 @@
 
 | Project | Description | Tech Stack | Links |
 |:--|:--|:--|:--|
-| **[BARTopUp](https://bartopup.my.id)** | Top-up platform for games, mobile credit, data packages, and PPOB bill payments, with automated 24/7 processing and transparent transaction status. Designed, built, and deployed solo, running in production. | Next.js, Bun, PostgreSQL, Docker, Cloudflare | [Live Site](https://bartopup.my.id) · 🔒 Private repo |
-| **[Sistem Satu Data Kelurahan Lebakgede](https://github.com/AdiraRadzan/SystemKelurahanLebakGede)** | Web application for village office (kelurahan) administration in Bandung: role-based access for 5 official roles, activity planning and approval workflow, incoming letter disposition, monthly calendar, Excel export, and population data synced from Google Sheets. | Next.js 16, TypeScript, Tailwind CSS, Zustand, Zod, Recharts | [Live Demo](https://system-kelurahan-lebak-gede.vercel.app) |
-| **[Dashboard Data Penduduk Lebakgede](https://github.com/AdiraRadzan/DataPendudukKelurahanLebakGede)** | Admin dashboard for managing resident data, with Google Sheets as the database. Includes statistics and charts, bulk editing, CSV import/export, a hashed PIN login with rate limiting, and an audit log. | HTML, CSS, JavaScript, Google Apps Script | [Live Demo](https://datapenduduklebakgede.vercel.app) |
-| **[TemuEvent](https://github.com/AdiraRadzan/Temu-Event)** | Event management platform for Indonesia with three roles (Admin, Event Organizer, User): event CRUD, organizer verification, participant registration, favorites, and ratings and reviews. | Laravel 12, PHP, Blade, Bootstrap 5, SQLite | [Repo](https://github.com/AdiraRadzan/Temu-Event) |
-| **[Yahtaj](https://yahtaj-phi.vercel.app/#/beranda)** | Ongoing web project. | Web | [Live Demo](https://yahtaj-phi.vercel.app/#/beranda) |
-| **[Rekayasa Fitur](https://github.com/AdiraRadzan/Rekayasa-Fitur)** | Group coursework on feature engineering: a text dataset of Instagram comments collected through an API, prepared for data processing. | Dataset (CSV), Data Collection via API | [Repo](https://github.com/AdiraRadzan/Rekayasa-Fitur) |
+| **BARTopUp** | Game top-ups, airtime, data packages, and PPOB bill payments, processed automatically 24/7. Designed, built, and operated solo. | Next.js, Bun, PostgreSQL, Docker, Cloudflare | [Live Site](https://bartopup.my.id) · 🔒 Private repo |
+| **Yahtaj** | Worship companion: the Qur'an with tafsir and audio, supplications and dhikr, prayer times, hadith, Qibla direction, and digital tasbih. No ads. | Next.js, React, TypeScript, Neon Postgres, Vercel | [Live Site](https://www.yahtaj.web.id/) |
+| **Maha Tour** | Website for a Bandung travel business: tour packages, Hiace and tour bus rental, and WhatsApp booking. | Next.js, React, Vercel | [Live Site](https://mahatourbandung.com) |
+| **Curly Princess** | Website for a beauty studio in Lembang: price list, work gallery, and WhatsApp booking. | Next.js, React, Vercel | [Live Site](https://www.curlyprincess.web.id/) |
+| **Satu Data Kelurahan** *(in development)* | Kelurahan Lebakgede administration system: activity planning and approval, letter dispositions, village calendar, 5 access roles, Excel export, and Google Sheets sync. | Next.js 16, TypeScript, Tailwind CSS, Zustand, Zod, Recharts | [Demo](https://system-kelurahan-lebak-gede.vercel.app) · [Repo](https://github.com/AdiraRadzan/SystemKelurahanLebakGede) |
+| **Data Penduduk** | Demographic dashboard with Google Sheets as the database: charts, bulk editing, CSV export, hashed PIN login with rate limiting, and audit log. | HTML, CSS, JavaScript, Apps Script | [Demo](https://datapenduduklebakgede.vercel.app) · [Repo](https://github.com/AdiraRadzan/DataPendudukKelurahanLebakGede) |
+| **TemuEvent** | Event platform with three roles (Admin, Organizer, User): event management, organizer verification, registration, favorites, ratings and reviews. | Laravel 12, PHP, Blade, Bootstrap 5, SQLite | [Repo](https://github.com/AdiraRadzan/Temu-Event) |
+
+---
+
+## 🧩 What I Do
+
+- **Web frontend:** fast, clean, accessible React and Next.js interfaces
+- **Dashboards & admin systems:** role-based access and approval workflows
+- **Laravel backend:** CRUD, authentication, and well-structured databases
+- **Android apps:** to complement web services
+- **UI/UX:** flows and visuals first, then code
+- **Deploy & DevOps:** Docker, Cloudflare, and Vercel
 
 ---
 
