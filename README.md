@@ -35,15 +35,17 @@ Hello, I'm Adira, a software engineer from Indonesia who enjoys building clean, 
 
 ## 🚀 Featured Projects
 
+<!-- PROJECTS:START -->
 | Project | Description | Tech Stack | Links |
 |:--|:--|:--|:--|
-| **BARTopUp** | Game top-ups, airtime, data packages, and PPOB bill payments, processed automatically 24/7. Designed, built, and operated solo. | Next.js, Bun, PostgreSQL, Docker, Cloudflare | [Live Site](https://bartopup.my.id) · 🔒 Private repo |
-| **Yahtaj** | Worship companion: the Qur'an with tafsir and audio, supplications and dhikr, prayer times, hadith, Qibla direction, and digital tasbih. No ads. | Next.js, React, TypeScript, Neon Postgres, Vercel | [Live Site](https://www.yahtaj.web.id/) |
-| **Maha Tour** | Website for a Bandung travel business: tour packages, Hiace and tour bus rental, and WhatsApp booking. | Next.js, React, Vercel | [Live Site](https://mahatourbandung.com) |
-| **Curly Princess** | Website for a beauty studio in Lembang: price list, work gallery, and WhatsApp booking. | Next.js, React, Vercel | [Live Site](https://www.curlyprincess.web.id/) |
-| **Satu Data Kelurahan** *(in development)* | Kelurahan Lebakgede administration system: activity planning and approval, letter dispositions, village calendar, 5 access roles, Excel export, and Google Sheets sync. | Next.js 16, TypeScript, Tailwind CSS, Zustand, Zod, Recharts | [Demo](https://system-kelurahan-lebak-gede.vercel.app) · [Repo](https://github.com/AdiraRadzan/SystemKelurahanLebakGede) |
-| **Data Penduduk** | Demographic dashboard with Google Sheets as the database: charts, bulk editing, CSV export, hashed PIN login with rate limiting, and audit log. | HTML, CSS, JavaScript, Apps Script | [Demo](https://datapenduduklebakgede.vercel.app) · [Repo](https://github.com/AdiraRadzan/DataPendudukKelurahanLebakGede) |
-| **TemuEvent** | Event platform with three roles (Admin, Organizer, User): event management, organizer verification, registration, favorites, ratings and reviews. | Laravel 12, PHP, Blade, Bootstrap 5, SQLite | [Repo](https://github.com/AdiraRadzan/Temu-Event) |
+| **BARTopUp** | Game top-ups, airtime, data packages, and bill payments (PPOB) running automatically 24/7. I designed, built, and operate it myself, from design to deployment. | Next.js, Bun, PostgreSQL, Docker, Cloudflare | [Live](https://bartopup.my.id) |
+| **Yahtaj** | A complete worship companion: the Qur’an in 30 juz with tafsir and murottal audio, 227 supplications and dhikr, prayer times for 517 cities and regencies, hadith from 9 narrators, Qibla direction, and a digital tasbih. No ads. | Next.js, React, TypeScript, Neon Postgres, Vercel | [Live](https://www.yahtaj.web.id/) |
+| **Maha Tour** | A website for a Bandung travel business: group tour packages with clear prices, Hiace and tour bus rental, and booking through WhatsApp. | Next.js, React, Vercel | [Live](https://mahatourbandung.com) |
+| **Curly Princess** | A website for a hair, nail, and brow studio in Lembang: full price list, work gallery, and a service picker that fills in a WhatsApp booking message. | Next.js, React, Vercel | [Live](https://www.curlyprincess.web.id/) |
+| **Satu Data Kelurahan** | Activity planning and approval, letter dispositions, and the village calendar in one system, with 5 access roles, Excel export, and Google Sheets sync. | Next.js 16, TypeScript, Tailwind, Zustand, Zod, Recharts | [Live](https://system-kelurahan-lebak-gede.vercel.app) · [Repo](https://github.com/AdiraRadzan/SystemKelurahanLebakGede) |
+| **Data Penduduk** | Google Sheets as the database, with demographic charts, bulk editing, CSV export, hashed PIN login with rate limiting, and an audit log. | HTML · CSS · JS, Apps Script, Google Sheets | [Live](https://datapenduduklebakgede.vercel.app) · [Repo](https://github.com/AdiraRadzan/DataPendudukKelurahanLebakGede) |
+| **TemuEvent** | An event platform with three roles (Admin, event organizer, and User): event management, organizer verification, registration, favorites, and ratings and reviews. | Laravel 12, PHP, Blade, Bootstrap 5, SQLite | [Repo](https://github.com/AdiraRadzan/Temu-Event) |
+<!-- PROJECTS:END -->
 
 ---
 
